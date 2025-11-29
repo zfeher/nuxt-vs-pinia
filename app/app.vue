@@ -1,6 +1,6 @@
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+    <h1>Nuxt 3 vs Pinia!</h1>
   </div>
 </template>
